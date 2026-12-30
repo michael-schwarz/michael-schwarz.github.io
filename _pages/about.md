@@ -25,3 +25,4 @@ Before joining NUS, I obtained my Dr. rer. nat. (*summa cum laude*) in Helmut Se
 During my PhD, I was also a member of the DFG Research Training Group [ConVeY](https://convey.in.tum.de) (Continuous Verification of Cyber-Physical Systems).
 
 I received my B.Sc. and M.Sc. from TUM in 2016 and 2019, respectively. During my master's studies, I spent one term on exchange at the University of Waterloo and another as a software engineering intern at NTNU.
+
